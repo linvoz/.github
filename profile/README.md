@@ -1,7 +1,7 @@
 # Mockfy — IELTS, without the fear
 
 Real exam practice. Every day. In your pocket.
-🌐 [mockfy.uz](https://mockfy.uz)
+🌐 [linvoz.com](https://linvoz.com)
 
 ## The problem
 - Official-style mock tests are paid, rare and come with a queue.
@@ -24,4 +24,4 @@ Real exam practice. Every day. In your pocket.
 - 🖨 Printable paper tests: PDF + MP3, answer keys with explanations, official answer sheet layout
 
 ## Get started
-Take a free IELTS mock test at **[mockfy.uz](https://mockfy.uz)**.
+Take a free IELTS mock test at **[linvoz.com](https://linvoz.com)**.
