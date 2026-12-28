@@ -1,4 +1,4 @@
-# Mockfy — IELTS, without the fear
+# Linvoz — IELTS, without the fear
 
 Real exam practice. Every day. In your pocket.
 🌐 [linvoz.com](https://linvoz.com)
